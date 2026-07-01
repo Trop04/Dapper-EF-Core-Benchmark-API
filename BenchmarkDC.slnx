@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../BenchmarkDC.Benchmark/BenchmarkDC.Benchmark.csproj" />
+  <Project Path="BenchmarkDC.csproj" />
+</Solution>

@@ -1,0 +1,6 @@
+@BenchmarkDC_HostAddress = http://localhost:5123
+
+GET {{BenchmarkDC_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
